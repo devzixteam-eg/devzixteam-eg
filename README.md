@@ -270,7 +270,7 @@ Tell us what problem you're solving and what you imagine the experience could lo
 
 <br />
 
-<!-- CUSTOM ANIMATED ASCII TERMINAL CARD -->
+<!-- ANIMATED ASCII TERMINAL CARD -->
 <img src="assets/devzix-ascii.svg" alt="DEVZIX Animated ASCII Terminal" width="100%" />
 
 </div>
@@ -329,8 +329,8 @@ Tell us what problem you're solving and what you imagine the experience could lo
 
 <br />
 
-<!-- ANIMATED MULTI-STOP GRADIENT FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B84F3,50:2563EB,100:7C3AED&height=175&section=footer&text=DEVZIX&fontSize=36&fontColor=FFFFFF&fontAlignY=54&desc=Have%20an%20idea%3F%20Let's%20build%20it.%20%E2%80%A2%20Built%20in%20Egypt&descSize=16&descAlignY=75&animation=twinkling" width="100%" alt="DEVZIX Footer Wave" />
+<!-- ANIMATED FOOTER WAVE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B84F3,50:2563EB,100:7C3AED&height=175&section=footer&text=DEVZIX&fontSize=36&fontColor=FFFFFF&fontAlignY=54&desc=Have%20an%20idea%3F%20Let%27s%20build%20it.%20%E2%80%A2%20Built%20in%20Egypt&descSize=16&descAlignY=75&animation=twinkling" width="100%" alt="DEVZIX Footer Wave" />
 
 <p>
   <sub>© DEVZIX • Built with curiosity, collaboration, and code in Egypt 🇪🇬</sub>

@@ -270,8 +270,24 @@ Tell us what problem you're solving and what you imagine the experience could lo
 
 <br />
 
-<!-- ANIMATED ASCII TERMINAL CARD -->
-<img src="assets/devzix-ascii.svg" alt="DEVZIX Animated ASCII Terminal" width="100%" />
+<!-- SOCIALS DOCK (Wrap each <img> in <a href="YOUR_URL">...</a> as profiles go live) -->
+<p><strong>Find Us Online</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub-Community-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/LinkedIn-Community-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/YouTube-Video%20Content-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
+  <img src="https://img.shields.io/badge/Instagram-Social-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/X-Social-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  <br />
+  <img src="https://img.shields.io/badge/Facebook-Social-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/Reddit-Community-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" />
+  <a href="mailto:devzix.team@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 </div>
 
@@ -306,34 +322,18 @@ Tell us what problem you're solving and what you imagine the experience could lo
   </tr>
 </table>
 
+<br />
+
 <div align="center">
 
-<br />
+<!-- ANIMATED CYBER-ASCII TERMINAL FOOTER -->
+<img src="assets/devzix-ascii.svg" alt="DEVZIX Animated ASCII Terminal Footer" width="100%" />
 
-<!-- SOCIALS DOCK (Wrap each <img> in <a href="YOUR_URL">...</a> as profiles go live) -->
-<p>
-  <img src="https://img.shields.io/badge/GitHub-Community-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/LinkedIn-Community-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  <img src="https://img.shields.io/badge/YouTube-Video%20Content-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
-  <img src="https://img.shields.io/badge/Instagram-Social-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  <img src="https://img.shields.io/badge/X-Social-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
-  <br />
-  <img src="https://img.shields.io/badge/Facebook-Social-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
-  <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-  <img src="https://img.shields.io/badge/Reddit-Community-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" />
-  <a href="mailto:devzix.team@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
-<br />
-
-<!-- ANIMATED FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B84F3,50:2563EB,100:7C3AED&height=175&section=footer&text=DEVZIX&fontSize=36&fontColor=FFFFFF&fontAlignY=54&desc=Have%20an%20idea%3F%20Let%27s%20build%20it.%20%E2%80%A2%20Built%20in%20Egypt&descSize=16&descAlignY=75&animation=twinkling" width="100%" alt="DEVZIX Footer Wave" />
+<br /><br />
 
 <p>
-  <sub>© DEVZIX • Built with curiosity, collaboration, and code in Egypt 🇪🇬</sub>
+  <strong>Have an idea? Let's build it.</strong><br />
+  <sub>© DEVZIX • Built with curiosity, collaboration, and code in Egypt 🇪🇬 • <a href="#top">Back to Top ⬆️</a></sub>
 </p>
 
 </div>

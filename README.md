@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 <!-- HERO COVER & LOGO -->
@@ -5,9 +7,17 @@
 
 <br /><br />
 
-<img src="assets/devzix-logo.webp" alt="DEVZIX Logo" width="135" />
+<img src="assets/devzix-logo.webp" alt="DEVZIX Logo" width="130" />
 
-<h1>DEVZIX</h1>
+<br /><br />
+
+<!-- ANIMATED ASCII BANNER (AUTO DARK/LIGHT THEME) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/DEVZIX.dark.svg?color=0B84F3,7C3AED" />
+  <img alt="DEVZIX Animated ASCII Banner" src="https://ascii.rest/banner/DEVZIX.svg?color=0B84F3,7C3AED" />
+</picture>
+
+<br />
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://devzix.com">
@@ -22,7 +32,7 @@
 <p>
   <a href="#-who-we-are">Who We Are</a> &nbsp;•&nbsp;
   <a href="#-what-we-do">What We Do</a> &nbsp;•&nbsp;
-  <a href="#-mission-and-vision">Mission & Vision</a> &nbsp;•&nbsp;
+  <a href="#-mission-and-vision">Mission &amp; Vision</a> &nbsp;•&nbsp;
   <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
   <a href="#-engineering-mindset">Mindset</a> &nbsp;•&nbsp;
   <a href="#-get-in-touch">Contact</a>
@@ -260,9 +270,47 @@ Tell us what problem you're solving and what you imagine the experience could lo
 
 <br />
 
-<!-- SOCIALS GRID (Wrap each <img> in <a href="YOUR_URL">...</a> as profiles go live) -->
-<p><strong>Find Us Online</strong></p>
+<!-- CUSTOM ANIMATED ASCII TERMINAL CARD -->
+<img src="assets/devzix-ascii.svg" alt="DEVZIX Animated ASCII Terminal" width="100%" />
 
+</div>
+
+<br />
+
+<!-- MODERN 3-COLUMN STUDIO FOOTER -->
+<table>
+  <tr>
+    <td width="33.33%" valign="top">
+      <h4>⚡ DEVZIX Studio</h4>
+      <p><strong>Turning Ideas Into Digital Reality.</strong></p>
+      <p>An Egyptian youth tech team crafting web platforms, backend systems, AI/ML experiments, and secure software.</p>
+      <p><sub>📍 Built in Egypt 🇪🇬</sub></p>
+    </td>
+    <td width="33.33%" valign="top">
+      <h4>🧭 Quick Explore</h4>
+      <ul>
+        <li><a href="#-who-we-are">Who We Are</a></li>
+        <li><a href="#-what-we-do">What We Do</a></li>
+        <li><a href="#-mission-and-vision">Mission &amp; Vision</a></li>
+        <li><a href="#-featured-projects">Featured Projects</a></li>
+        <li><a href="#-engineering-mindset">Engineering Mindset</a></li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h4>📡 Direct Channels</h4>
+      <p><strong>Website:</strong> <a href="https://devzix.com">devzix.com</a></p>
+      <p><strong>Email:</strong> <a href="mailto:devzix.team@gmail.com">devzix.team@gmail.com</a></p>
+      <p><strong>Status:</strong> <code>Open to ideas &amp; collaborations</code></p>
+      <p><a href="#top">⬆️ Back to Top</a></p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<br />
+
+<!-- SOCIALS DOCK (Wrap each <img> in <a href="YOUR_URL">...</a> as profiles go live) -->
 <p>
   <img src="https://img.shields.io/badge/GitHub-Community-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/LinkedIn-Community-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -281,12 +329,11 @@ Tell us what problem you're solving and what you imagine the experience could lo
 
 <br />
 
-<!-- ANIMATED FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B84F3,100:7C3AED&height=140&section=footer&text=Have%20an%20idea%3F%20Let's%20build%20it.&fontSize=26&fontColor=FFFFFF&animation=twinkling&fontAlignY=68" width="100%" alt="DEVZIX Footer Wave" />
+<!-- ANIMATED MULTI-STOP GRADIENT FOOTER WAVE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B84F3,50:2563EB,100:7C3AED&height=175&section=footer&text=DEVZIX&fontSize=36&fontColor=FFFFFF&fontAlignY=54&desc=Have%20an%20idea%3F%20Let's%20build%20it.%20%E2%80%A2%20Built%20in%20Egypt&descSize=16&descAlignY=75&animation=twinkling" width="100%" alt="DEVZIX Footer Wave" />
 
 <p>
-  <strong>Built with curiosity, collaboration, and code in Egypt 🇪🇬</strong><br />
-  <sub>© DEVZIX. All rights reserved.</sub>
+  <sub>© DEVZIX • Built with curiosity, collaboration, and code in Egypt 🇪🇬</sub>
 </p>
 
 </div>
